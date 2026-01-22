@@ -1,0 +1,5 @@
+# ADK and Vertex AI dependencies for secure agent deployment
+google-adk>=1.0.0
+google-cloud-aiplatform[adk,agent_engines]>=1.55.0
+pydantic>=2.0.0
+fastapi>=0.100.0
